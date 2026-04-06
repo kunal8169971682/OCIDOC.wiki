@@ -63,70 +63,53 @@ td
 	background:#E49EDD;
 	mso-pattern:black none;}
 .xl65
-	{color:windowtext;
-	border-top:none;
-	border-right:none;
+	{text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;
-	background:#E49EDD;
+	border-left:none;
+	background:#94DCF8;
 	mso-pattern:black none;}
 .xl66
 	{text-align:left;
 	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:none;
-	background:#94DCF8;
-	mso-pattern:black none;}
-.xl67
-	{text-align:left;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
 	border-bottom:none;
 	border-left:none;
 	background:#94DCF8;
 	mso-pattern:black none;}
+.xl67
+	{font-weight:700;
+	text-decoration:underline;
+	text-underline-style:single;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
 .xl68
 	{font-weight:700;
 	text-decoration:underline;
 	text-underline-style:single;
 	vertical-align:middle;
-	border:.5pt solid windowtext;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
 	white-space:normal;}
 .xl69
-	{vertical-align:middle;
+	{color:windowtext;
+	font-weight:700;
 	border:.5pt solid windowtext;
-	white-space:normal;}
+	background:#E49EDD;
+	mso-pattern:black none;}
 .xl70
 	{vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:none;
-	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;
+	border:.5pt solid windowtext;
+	background:#C0E6F5;
+	mso-pattern:#C0E6F5 none;
 	white-space:normal;}
 .xl71
-	{font-weight:700;
-	text-decoration:underline;
-	text-underline-style:single;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:none;
-	border-left:.5pt solid windowtext;
-	white-space:normal;}
-.xl72
 	{vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:none;
-	border-left:.5pt solid windowtext;
-	white-space:normal;}
-.xl73
-	{vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:none;
-	border-bottom:none;
-	border-left:.5pt solid windowtext;
+	border:.5pt solid windowtext;
 	white-space:normal;}
 -->
 </style>
@@ -135,16 +118,16 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-Sr.   No | Difference | Fault   Domain (FD) | Availability   Domain (AD) | Region
+Sr.   No | Difference | Region | Availability   Domain (AD) | Fault   Domain (FD)
 -- | -- | -- | -- | --
-1 | Stands for  :- | Fault Domain | Availability Domain | Region
-2 | Definition  :- | A   group of hardware (servers) within an AD | A   physically isolated data center within a region | A   geographical area containing one or more ADs
-3 | Level  :- | Lowest level (inside AD) | Medium level (inside Region) | Highest level
-4 | Protection   against  :- | Hardware   failures (server/rack failure) | Data   center failures (power, cooling, network issues) | Large-scale   disasters (region outage)
-5 | Purpose  :- | Fault tolerance | High availability | Disaster recovery & global   access
-6 | Isolation   :- | Logical   isolation | Physical   isolation | Geographic   isolation
-7 | Recommended for  :- | Distributing instances within   same AD | Running apps across multiple   data centers | Backup and failover across   locations
-8 | Example  :- | Different   racks/servers in same data center | Different   buildings in same city | Different   cities (Mumbai, Hyderabad)
+1 | Stands   for  :- | Region | Availability   Domain | Fault   Domain
+2 | Definition    :- | A geographical area containing one or more ADs | A physically isolated data center within a   region | A group of hardware (servers) within an AD
+3 | Level  :- | Highest   level | Medium   level (inside Region) | Lowest   level (inside AD)
+4 | Protection against  :- | Large-scale disasters (region outage) | Data center failures (power, cooling, network   issues) | Hardware failures (server/rack failure)
+5 | Purpose  :- | Disaster   recovery & global access | High   availability | Fault   tolerance
+6 | Isolation :- | Geographic isolation | Physical isolation | Logical isolation
+7 | Recommended   for  :- | Backup   and failover across locations | Running   apps across multiple data centers | Distributing   instances within same AD
+8 | Example    :- | Different cities (Mumbai, Hyderabad) | Different buildings in same city | Different racks/servers in same data center
 
 
 
