@@ -57,5 +57,59 @@ IAM Policy ensures the right people get the right access to the right resources.
 # Policy Syntax (Most Asked in Interview)
 
 👉 ## Standard format:
-
+```
      Allow group <group-name> to <verb> <resource-type> in compartment <compartment-name>
+```
+#   How to Create IAM Policy (OCI Steps)
+1. Open ☰ (Burger Menu)
+2. Go to Identity & Security → Policies
+3. Select Compartment
+4. Click Create Policy
+5. Add:
+* Name
+* Description
+* Policy statement
+
+***
+# **Real-Time IAM Policy Examples (OCI)**
+## Situation:
+
+Company has 3 environments:
+
+* Dev (Development)
+* QA (Testing)
+* Prod (Production)
+
+**Requirement:**
+* Dev team → full access in Dev only
+* QA team → limited access in QA
+* No one should touch Prod except Admin
+
+Policies:
+
+ Allow group DevTeam to manage all-resources in compartment Dev
+
+ Allow group QATeam to use instance-family in compartment QA
+
+ Allow group Admins to manage all-resources in compartment Prod
+
+Explanation:
+
+ Devs can do anything in Dev
+
+ QA can only operate (not create/delete)
+
+ Only Admin handles Production
+
+***
+What is Policy Limit in OCI?
+
+👉 Simple Meaning:
+
+* Each compartment can have maximum 500 policy statements
+
+📌 Important:
+
+* 1 line starting with “Allow” = 1 statement
+* It doesn’t matter how many policy documents you create
+👉 OCI counts total statements
