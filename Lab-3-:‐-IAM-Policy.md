@@ -36,3 +36,26 @@ IAM Policy ensures the right people get the right access to the right resources.
 * ❌ Cannot change anything
 
 👉 Like: Opening a file but not editing it
+
+3. Use
+* Can operate resources
+* Example:
+* Start/stop VM
+* Connect to DB
+* ❌ Cannot create/delete
+
+👉 Like: Using an app but not installing/uninstalling 
+
+4. Manage (Highest Access)
+* Full control
+* Example:
+* Create, update, delete resources
+
+👉 Like: Admin access 
+***
+
+# Policy Syntax (Most Asked in Interview)
+
+👉 ## Standard format:
+
+     Allow group <group-name> to <verb> <resource-type> in compartment <compartment-name>
