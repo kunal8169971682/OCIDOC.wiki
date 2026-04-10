@@ -217,3 +217,19 @@ AllUsers group → manage all-resources
 
 👉 Add user temporarily
 👉 Remove later
+
+***
+# 7. 👤 Step-by-Step: Create User in OCI 
+Step 1. 👉 Click ☰ (Burger Menu)
+
+Step 2. 👉 Go to
+Identity & Security → Users
+
+Step 3. 👉 Click Create User
+
+Step 4. 👉 Enter details:
+
+* Name → (e.g., Kunal_User)
+* Description → Developer or Admin
+
+Step 5. 👉 Click Create
