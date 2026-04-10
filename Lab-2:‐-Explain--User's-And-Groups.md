@@ -233,3 +233,24 @@ Step 4. 👉 Enter details:
 * Description → Developer or Admin
 
 Step 5. 👉 Click Create
+
+🔐 Step 6 (Very Important – Login Access)
+
+👉 After creating user:
+
+* Click on the user
+* Go to Capabilities / Credentials
+* Create:
+* Password (for console login)
+* OR API key (for programmatic access)
+---------------------------------------------
+## 📌 Real-Time Example
+
+👉 Create user:
+
+* Name: Rahul
+
+👉 Use case:
+
+* Rahul is a developer
+* Will be added to DevTeam group
