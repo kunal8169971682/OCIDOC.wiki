@@ -254,3 +254,36 @@ Step 5. 👉 Click Create
 
 * Rahul is a developer
 * Will be added to DevTeam group
+
+***
+# 8. 👥 Step-by-Step: Create Group in OCI 
+
+Step 1. 👉 Click ☰ (Burger Menu)
+
+Step 2. 👉 Go to
+Identity & Security → Groups
+
+Step 3. 👉 Click Create Group
+
+Step 4. 👉 Enter details:
+
+* Name → (e.g., DevTeam)
+* Description → Developers group
+
+Step 5. 👉 Click Create
+
+## 🔹 Step: Add User to Group (Very Important)
+
+🛠️ Steps:
+* Open Group (DevTeam)
+* Click Add User to Group
+* Select user (e.g., Rahul)
+* Click Add
+----------------
+👉 Now user inherits group permissions
+--------------------------------
+### 🔗 Final Step: Attach Policy to Group
+👉 Without policy → user has no access
+
+Example Policy:
+`Allow group DevTeam to manage instance-family in compartment Dev`
