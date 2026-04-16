@@ -139,10 +139,18 @@ Step 3: Simplify policies
 
 ## Steps:-
 * 👉 Click ☰ (Burger Menu)
+     
+<img width="1365" height="600" alt="1" src="https://github.com/user-attachments/assets/9bd80394-a350-465b-8695-2fdc321ff2bf" />
+
+
 * 👉 Go to
                 Identity & Security → Compartments
+      
+<img width="1365" height="563" alt="2 burger menu and identity security" src="https://github.com/user-attachments/assets/d4191564-aae6-42b9-b4e6-1bf760bb8ca3" />
+
 
 * 👉 Click Create Compartment
+     
 * 👉 Enter details:
 
 Name (e.g., Dev)
