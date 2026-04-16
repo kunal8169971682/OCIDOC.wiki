@@ -219,20 +219,53 @@ AllUsers group → manage all-resources
 👉 Remove later
 
 ***
-# 7. 👤 Step-by-Step: Create User in OCI 
-Step 1. 👉 Click ☰ (Burger Menu)
+# 7. 👤 Step-by-Step: Create User And Group in OCI Instances
+ 👉 Click ☰ (Burger Menu)
+<img width="1365" height="598" alt="1 click on burger menu " src="https://github.com/user-attachments/assets/fceadf3b-d188-4da5-a690-ee1330bbb7bf" />
 
-Step 2. 👉 Go to
+ 👉 Go to
 Identity & Security → Users
+<img width="1365" height="602" alt="2 click on indentity secutrity for create user" src="https://github.com/user-attachments/assets/cd538755-0726-4ffc-a5ae-e2b7e5b9a4d8" />
 
-Step 3. 👉 Click Create User
+ 👉 After that view domain and click on that
+  
+<img width="1365" height="600" alt="3 after that view domain and click on that" src="https://github.com/user-attachments/assets/10ce0bf0-1002-47c9-bf32-0906006cb7f2" />
 
-Step 4. 👉 Enter details:
+ 👉 Click on domain
+<img width="1365" height="600" alt="3 after that view domain and click on that" src="https://github.com/user-attachments/assets/2aa1be3b-6ebc-4446-a979-1df9341790db" />
+ 
+ 👉 Click on default link 
+<img width="1365" height="600" alt="4 click on default link " src="https://github.com/user-attachments/assets/a2f101fb-f0ff-4313-a17e-43ccdcd54e5e" />
 
-* Name → (e.g., Kunal_User)
-* Description → Developer or Admin
+ 👉 Go to user management
+<img width="1363" height="601" alt="5 go to user management" src="https://github.com/user-attachments/assets/ec0afe6d-ef82-4b20-be69-d29537730e10" />
 
-Step 5. 👉 Click Create
+ 👉 Click on create user
+ 
+<img width="1364" height="601" alt="6 click on create user" src="https://github.com/user-attachments/assets/81f38d75-7686-4f2f-b0bf-50b991d68b7d" />
+
+ 👉 Fill the details and create the user 
+    
+<img width="1365" height="603" alt="7 fill d details and create the user " src="https://github.com/user-attachments/assets/c4948767-68c9-4899-8b27-b94cf03baef0" />
+
+ 👉 You can view the user which we have create now
+   
+<img width="1365" height="598" alt="8 you can view the user which we have create now" src="https://github.com/user-attachments/assets/6f1e7473-3113-4504-8cd7-0306aec52086" />
+
+ 👉 Now scroll down and see the groups click on create 
+    
+<img width="1365" height="650" alt="9 now scroll down n see the gruops click on create " src="https://github.com/user-attachments/assets/e94a4da8-bf7d-4bcb-be20-a98434644dc0" />
+
+ 👉 Now you create the group and filling the details  
+   
+<img width="1364" height="564" alt="10 now you create the gruop filling d details " src="https://github.com/user-attachments/assets/ee734b60-eefb-4385-a948-2b07f673c02a" />
+
+ 👉 Our grup is also created 
+   
+<img width="1365" height="598" alt="11 our grup is also created" src="https://github.com/user-attachments/assets/5ed0d654-bca7-4464-85e7-8c3c4b02d56a" />
+
+
+***
 
 🔐 Step 6 (Very Important – Login Access)
 
