@@ -61,14 +61,17 @@ IAM Policy ensures the right people get the right access to the right resources.
      Allow group <group-name> to <verb> <resource-type> in compartment <compartment-name>
 ```
 #   How to Create IAM Policy (OCI Steps)
-1. Open ☰ (Burger Menu)
-2. Go to Identity & Security → Policies
-3. Select Compartment
-4. Click Create Policy
-5. Add:
-* Name
-* Description
-* Policy statement
+1. Open ☰ (Burger Menu)-->  Go to Identity & Security → Policies
+   
+<img width="1365" height="598" alt="1 click on burger menu " src="https://github.com/user-attachments/assets/1d3f7f91-39d5-4b93-976a-09dc50160054" />
+
+<img width="1365" height="602" alt="2 click on indentity secutrity for create user" src="https://github.com/user-attachments/assets/79c5b9e1-6bac-4f11-9f2b-a00184265eb5" />
+
+<img width="1365" height="448" alt="13 click on create policy " src="https://github.com/user-attachments/assets/c963cf0c-38c8-4809-bfbd-e2f4ee824e73" />
+
+<img width="1365" height="602" alt="14 this how our policy looks" src="https://github.com/user-attachments/assets/f90a71c9-732c-4e86-95d7-9059a67fba61" />
+
+
 
 ***
 # **Real-Time IAM Policy Examples (OCI)**
