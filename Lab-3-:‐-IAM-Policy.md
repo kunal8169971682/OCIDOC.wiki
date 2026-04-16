@@ -69,6 +69,9 @@ IAM Policy ensures the right people get the right access to the right resources.
 
 <img width="1365" height="448" alt="13 click on create policy " src="https://github.com/user-attachments/assets/c963cf0c-38c8-4809-bfbd-e2f4ee824e73" />
 
+<img width="897" height="338" alt="image" src="https://github.com/user-attachments/assets/4d1aa7b4-f6c1-437b-a15e-eb419a682e7b" />
+
+
 <img width="1365" height="602" alt="14 this how our policy looks" src="https://github.com/user-attachments/assets/f90a71c9-732c-4e86-95d7-9059a67fba61" />
 
 
