@@ -36,6 +36,11 @@
 
 5. Connect using arrows (optional)
 
+Example :- 
+
+<img width="1361" height="684" alt="image" src="https://github.com/user-attachments/assets/30658b7f-92b3-4ec3-89d3-1783f4076d80" />
+
+
 --------------------------------------------------
 
 <img width="1365" height="600" alt="image" src="https://github.com/user-attachments/assets/055631d0-cb75-4fef-85b2-9398bdbe132b" />
