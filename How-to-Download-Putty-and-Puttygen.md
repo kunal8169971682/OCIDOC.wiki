@@ -15,7 +15,7 @@ Step 3 :- Once you click on “Download PuTTY,” a new page will open. On that 
 <img width="1365" height="604" alt="Step 3 donwload exe along with your system type " src="https://github.com/user-attachments/assets/14a6a665-8303-404b-8493-48b3b4ef3714" />
 
 ***
-# Now how to downlaod puttygen ?
+# Now how to download puttygen ?
 
 Step 1 :- Go to Google and type Puttygen Download for Windows.
 
