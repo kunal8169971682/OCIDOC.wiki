@@ -59,8 +59,10 @@ Make sure you have:
 
 <img width="1365" height="600" alt="image" src="https://github.com/user-attachments/assets/e320cece-876f-4578-9dfc-a880bf996de0" />
 
-🔹 Step 3:  Once you get in Instance click on create and then fill d details like Name , Compartment name 
-After filling the details scroll down you will see the placement section under that section you have to select availabilty domain which is "AD1".
+🔹 Step 3:  Once you access the Instance section, click on Create Instance.
+Enter the required details such as the Instance Name and select the appropriate Compartment.
+After completing these fields, scroll down to the Placement section.
+Under this section, choose the Availability Domain as AD-1.
 
 <img width="1365" height="598" alt="image" src="https://github.com/user-attachments/assets/c92a9820-712b-4d8e-9840-25fe2cc3ad4f" />
 
@@ -68,8 +70,9 @@ After filling the details scroll down you will see the placement section under t
 
 <img width="1365" height="598" alt="image" src="https://github.com/user-attachments/assets/053cfafe-4267-4953-b499-bb511110a504" />
  
-🔹 Step 3: After that scroll down and you will see Advance option click on that, now you have to select capacity type there are 5 types.
-            Out of it we have to select "On-demand capacity" .
+🔹 Step 3: After that, scroll down and locate the Advanced Options section, then click to expand it.
+Within this section, navigate to the Capacity Type setting, where multiple options are available.
+From the available choices, select On-Demand Capacity.
 
     * On-demand capacity 
     * preemtible capacity
@@ -82,7 +85,7 @@ After filling the details scroll down you will see the placement section under t
 
 
 
-  Explain in details :- 
+#    Explain in details :- 
 
 ## 1. On-Demand Capacity
 
@@ -182,18 +185,23 @@ Key points:
 ***
 
 
-🔹 Step 4: After that there will be Fault domain which oracle itself choose by default we don't have todo anything.
+🔹 Step 4: Next, you will see the Fault Domain section. This is automatically selected by Oracle by default, so no manual changes are required.
    
 <img width="1365" height="603" alt="image" src="https://github.com/user-attachments/assets/eb46bf7e-70c6-48db-a79d-4586f9598c2e" />
 
 
-🔹 Step 5: Next scroll down you will view Image and shape , click on "Change Image" and select Oracle Linus image 
+🔹 Step 5: Next, scroll down to the Image and Shape section. Click on Change Image, then select the Oracle Linux image from the available options.
 
 <img width="1365" height="574" alt="image" src="https://github.com/user-attachments/assets/90da0172-339c-4ede-b96b-9442ae6957f2" />
 
 <img width="1365" height="599" alt="image" src="https://github.com/user-attachments/assets/9f5b5d47-8f4f-4410-a9c5-29ffb532d031" />
 
-🔹 Step 6: Go down --> Shape --> click on "Change Shape"  ---> select "Virtual Machine" ---> Shape series you have to select "AMD" and then select shape name of your server we have select "VM.standard.E5.Flex" this indicated the size of the server in another word we called tshirt size of your server --> and then click on select shape 
+🔹 Step 6: Scroll down to the Shape section and click on Change Shape.
+            In the shape configuration window, select Virtual Machine as the instance type.
+            Under Shape Series, choose AMD, and then select the shape VM.Standard.E5.Flex.
+            This shape represents the size and configuration of your server (often referred to as the T-shirt size).
+            Once selected, click on Select Shape to proceed.
+ 
 
 <img width="1365" height="599" alt="image" src="https://github.com/user-attachments/assets/fb443f6f-1d63-4e1c-8b3f-ba18c1763e3a" />
 
@@ -202,42 +210,71 @@ Key points:
 <img width="1365" height="602" alt="image" src="https://github.com/user-attachments/assets/3698f2ab-6e61-44b3-8afc-00a19e05e8cc" />
 
 
-🔹 Step 7: Once you select shape , you have to click on next button 
+🔹 Step 7: Once the shape is selected, click on the Next button to proceed to the next step.
+
 
 <img width="1365" height="602" alt="image" src="https://github.com/user-attachments/assets/fdecb9a9-0005-4116-bbc1-93af81fd2292" />
 
 
-🔹 Step 8: After that in Security Section don't do anything just simple click on next 
+🔹 Step 8: In the Security section, no changes are required.
+             Simply click on the Next button to proceed.
+
 
 <img width="1365" height="600" alt="image" src="https://github.com/user-attachments/assets/86f414c8-cf53-4e44-8b7a-3316514c4a4a" />
 
 
-🔹 Step 9: Now in Network section select Primary network as a "Select existing virtual cloud network" And under Virtual cloud network compartment select the "Hub_Network_Compartment", make sure the compartment selection is very curcial seelct wisely ---> after that in Subnet section select "Select existing subnet" and select subnet compartment as  "Hub_Network_Compartment" And subnet as "public subnet-Hub_Network (regional)" 
+
+🔹 Step 9: In the Network section, set the Primary Network to Select existing virtual cloud network.
+           Then, under Virtual Cloud Network Compartment, choose Hub_Network_Compartment. Ensure that the compartment selection is accurate, as this is a                           
+           critical step.
+           Next, in the Subnet section, select Select existing subnet.
+           Choose the Subnet Compartment as Hub_Network_Compartment, and then select the subnet public subnet-Hub_Network (regional).
+
 
 <img width="1358" height="600" alt="image" src="https://github.com/user-attachments/assets/4c54befe-ee8b-4b24-b2ca-29ef536f11f0" />
 
 <img width="1363" height="593" alt="image" src="https://github.com/user-attachments/assets/4dee9b6a-607a-4289-ab9f-8157cce31cce" />
 
 
-🔹 Step 10: After that in same Networking page you will see  Private IPv4 address assignment in that keep Private IPv4 address as "Automatically assign private IPv4 address"
+🔹 Step 10:  On the same Networking page, locate the Private IPv4 Address Assignment section.
+              Ensure that the option Automatically assign private IPv4 address is selected.
+
 
 <img width="1365" height="600" alt="image" src="https://github.com/user-attachments/assets/a47d6240-603c-4756-8f79-0c8b40d46f15" />
 
-🔹 Step 11: After that in Public IPv4 address assignment make sure that the Automatically assign public IPv4 address should always be enabled 
+
+🔹 Step 11: Here’s a more professional and clear version:
+
+            > Next, in the **Public IPv4 Address Assignment** section, ensure that the option **Automatically assign public IPv4 address** is enabled.
+
 
 <img width="1365" height="601" alt="image" src="https://github.com/user-attachments/assets/74156eb3-c7a1-4180-a0c9-1646f7058ca5" />
 
 
-🔹 Step 12: Now if we scroll down you will see Add SSH keys make sure that for a fisrt time if we are creating instance we have to select "Generate a key pair for me" because it will generate private and public key for us after that once you download on both of them saved it in local folder one more thing this 2 keys are in pem format but we have to login in server we haev convert private key into ppk format and for that for purpose we have softwatre called putty gen. 
+🔹 Step 12: Next, scroll down to the Add SSH Keys section.
+            If you are creating an instance for the first time, select Generate a key pair for me. This will automatically generate both a public key and          
+            a private key.
+
+           Download both keys and securely store them in a local folder.
+
+           Please note that the keys are generated in .pem format. To connect to the server using tools like PuTTY, you need to convert the private key 
+           into .ppk format.
+           This conversion can be done using PuTTYgen.
+
 
 <img width="1362" height="593" alt="image" src="https://github.com/user-attachments/assets/43505ed2-9337-49db-91f1-ed3fa85f4e0f" />
 
-🔹 Step 13: Now once you download the keys click on next then Storage section will come in that under Boot volume you will get "Specify a custom boot volume size and performance setting" enabled that 
+
+🔹 Step 13:  Once the SSH keys are downloaded, click on the Next button to proceed.
+              In the Storage section, navigate to the Boot Volume configuration.
+              Here, enable the option Specify a custom boot volume size and performance settings.
 
 <img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/17ff3019-618e-426d-be6b-0069bff155ef" />
 
 --------------
-Once you enabled that, Boot volumn Size will appear make it 100GB Size as per oracle says because if u need to update after ctreating server your application will not hang 
+Once this option is enabled, the Boot Volume Size field will appear.
+Set the boot volume size to 100 GB, as recommended by Oracle.
+This helps ensure better performance and avoids potential issues (such as application slowdowns or hangs) when performing updates after the server is created.
 
 <img width="1365" height="598" alt="image" src="https://github.com/user-attachments/assets/36bc2d58-a962-431d-8515-c79d32ef20ad" />
 ------------------------
@@ -248,15 +285,16 @@ Once you enabled that, Boot volumn Size will appear make it 100GB Size as per or
 <img width="1365" height="602" alt="image" src="https://github.com/user-attachments/assets/e8f44a5e-cd70-4e6b-be9a-d8a579da675f" />
 
 
-
 🔹 Step 15: So now the server is created Now just refresh the page or again go to humburger and click on Compute --> Instacne and select your compartment in which you created the server/instance once you select you will see your server name 
 
 <img width="1365" height="646" alt="image" src="https://github.com/user-attachments/assets/3b26b334-ec6f-4458-bad6-9dc0b2f3f595" />
 
 🔹 Step 16: in Instances page you will see your server along with that you will get your public / private IP 
+
 <img width="1362" height="591" alt="image" src="https://github.com/user-attachments/assets/0ebb8416-66d4-43d2-a557-2415b1fd6f60" />
 
 🔹 Step 17: Now we have to convert the private key from .pem format to .ppk format which we have donwloaded in step 13, for that we need putty and putty gen software 
+
 <img width="626" height="478" alt="image" src="https://github.com/user-attachments/assets/d3bcb914-1fc3-481a-a8d1-c6e7380491f9" />
 
 🔹 Step 18: In Puttygen software click on "Load" button
