@@ -48,3 +48,83 @@ UDP is a fast, connectionless protocol.
 * Streaming or real-time services may use UDP
 
 ***
+
+# 2. Trusted vs Untrusted Network
+
+🔸 Trusted Network
+
+A network you control and consider secure
+
+✔ Examples:
+* Office internal network
+* Private cloud (OCI VCN)
+* Database subnet
+
+🔸 Untrusted Network
+
+A network that is external and potentially unsafe
+
+✔ Examples:
+* Internet
+* Public WiFi
+* External users accessing your app
+
+🔸 Real-Life Scenario:
+
+* Your bank server is in a trusted network
+* Customers accessing it from internet → untrusted network
+
+🔸 OCI Perspective:
+* VCN (Virtual Cloud Network) = Trusted
+* Internet Gateway traffic = Untrusted
+
+# 3. Firewall (Deep Explanation)
+
+🔸 What is Firewall?
+
+A firewall is a security system that filters traffic based on rules
+
+🔸 Types of Rules:
+* Allow / Deny based on:
+* IP address
+* Port number
+* Protocol (TCP/UDP)
+
+🔸 Real-Life Example:
+
+Office security:
+
+* Employees allowed
+* Unknown visitors blocked
+
+🔸 Technical Example:
+* Allow: Port 443 (HTTPS)
+* Block: Port 23 (Telnet - insecure)
+
+🔸 OCI Perspective:
+* Security Lists → subnet level firewall
+* NSG (Network Security Group) → instance level firewall
+
+# 4. Route (Traffic Flow Concept)
+
+🔸 What is Route?
+
+A route defines where the traffic should go
+
+🔸 Example:
+
+You send a parcel:
+
+Courier chooses best path → highways, roads
+
+🔸 Technical Example:
+* Traffic to internet → Internet Gateway
+* Traffic to private server → internal route
+
+🔸 OCI Perspective:
+
+* Route Tables define:
+* 0.0.0.0/0 → Internet Gateway
+* Private CIDR → Local routing
+
+# 5. Gateway (Connection Bridge)
