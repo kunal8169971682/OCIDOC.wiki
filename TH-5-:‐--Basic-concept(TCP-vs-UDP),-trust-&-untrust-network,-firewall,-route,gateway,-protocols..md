@@ -156,3 +156,39 @@ A gateway is a bridge between two different networks
 
 Gateway = Door to outside world
 
+
+# 6. Protocols (Communication Rules)
+
+🔸 What is Protocol?
+
+A protocol is a set of rules that devices follow to communicate
+
+🔸 Real-Life Analogy:
+
+Like language:
+
+* English → communication works
+* Different languages → confusion
+
+
+<img width="846" height="330" alt="image" src="https://github.com/user-attachments/assets/7a6a8871-ca01-4f81-bd27-f740a6699b34" />
+
+
+🔸 Real Flow Example:
+
+When you open a website:
+
+1. DNS → finds IP
+2. TCP → establishes connection
+3. HTTPS → loads secure page
+
+-----------------------
+
+# 🔚 Final Conclusion
+
+These networking concepts are essential in OCI cloud environments because they help in:
+
+* Securing applications (Firewall, Trusted networks)
+* Managing traffic (Routing, Gateway)
+* Ensuring communication (Protocols, TCP/UDP)
+
