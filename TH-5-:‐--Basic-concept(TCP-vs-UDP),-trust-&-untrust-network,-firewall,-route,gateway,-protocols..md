@@ -128,3 +128,31 @@ Courier chooses best path → highways, roads
 * Private CIDR → Local routing
 
 # 5. Gateway (Connection Bridge)
+
+🔸 What is Gateway?
+
+A gateway is a bridge between two different networks
+
+🔸 Types with Examples:
+
+## 1. Internet Gateway
+* Connects VCN to internet
+
+👉 Example: Public website access
+
+## 2. NAT Gateway
+
+* Allows private subnet to access internet (without exposing it)
+
+👉 Example: Server downloading updates securely
+
+## 3. Service Gateway
+
+* Connects privately to OCI services
+
+👉 Example: Access Object Storage without internet
+
+🔸 Simple Analogy:
+
+Gateway = Door to outside world
+
