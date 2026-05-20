@@ -29,3 +29,17 @@ Step 1. Create Tool and give details accordingly to ur requiremernt.
 
 
 <img width="1354" height="428" alt="image" src="https://github.com/user-attachments/assets/dc22e133-209b-42c5-9fd8-322d7bcf843b" />
+
+
+## Now once the tool is created we have to publish ESS job lets see how its work.
+
+A> --> Go to Home Page --> Navigation menu --> Schedule process --> "Process Agent Document"
+
+<img width="1356" height="642" alt="image" src="https://github.com/user-attachments/assets/87631766-b191-4e86-bbc5-0ee13b10b6b1" />
+
+<img width="1361" height="594" alt="image" src="https://github.com/user-attachments/assets/1ed8343f-9f07-4cc6-83ec-0a625fb4bf12" />
+ 
+
+
+
+B> --> 
