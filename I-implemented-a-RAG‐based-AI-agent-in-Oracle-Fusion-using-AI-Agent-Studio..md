@@ -39,7 +39,14 @@ A> --> Go to Home Page --> Navigation menu --> Schedule process --> "Process Age
 
 <img width="1361" height="594" alt="image" src="https://github.com/user-attachments/assets/1ed8343f-9f07-4cc6-83ec-0a625fb4bf12" />
  
+<img width="1365" height="483" alt="image" src="https://github.com/user-attachments/assets/3d1e8584-2b4b-4268-ad44-b9d5c11af103" />
 
 
 
-B> --> 
+ Now once above step is completed we have again go to AI Studio and search the tool which we have created recently and click on edit and go way to the where we have uplaode dthe document and see the state is now published 
+
+<img width="1356" height="451" alt="image" src="https://github.com/user-attachments/assets/66ee3504-b3f0-4cac-b40b-03f98560597e" />
+
+<img width="1351" height="601" alt="image" src="https://github.com/user-attachments/assets/52f052a2-1eb1-4ef5-9901-4e793020150c" />
+
+ 
