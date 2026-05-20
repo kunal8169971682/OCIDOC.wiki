@@ -4,7 +4,7 @@
 
 # 3. Create Agent --> Agent IXT Company policy Worker
 
-# 4. Run ESS Job --> Process Agent Document
+# 4. Run ESS Job --> "Process Agent Document"
 
 # 5. Plublish AI agent
 
@@ -43,10 +43,10 @@ A> --> Go to Home Page --> Navigation menu --> Schedule process --> "Process Age
 
 
 
- Now once above step is completed we have again go to AI Studio and search the tool which we have created recently and click on edit and go way to the where we have uplaode dthe document and see the state is now published 
+ Now once above step is completed we have again go to AI Studio and search the tool which we have created recently and click on edit and go way to the down where we have uploaded the document and see the state is now published 
 
 <img width="1356" height="451" alt="image" src="https://github.com/user-attachments/assets/66ee3504-b3f0-4cac-b40b-03f98560597e" />
 
-<img width="1351" height="601" alt="image" src="https://github.com/user-attachments/assets/52f052a2-1eb1-4ef5-9901-4e793020150c" />
+<img width="1351" height="601" alt="image" src="https://github.com/user-attachments/assets/8d945e9c-dc41-4f12-8c9e-9c1e4c7b45e9" />
 
  
