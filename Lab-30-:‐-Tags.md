@@ -43,4 +43,48 @@ OCI mainly has 2 types of Tags :-
 
 ### Step 4:- Hit create, and the tag namespace has been created
 
+<img width="1365" height="536" alt="image" src="https://github.com/user-attachments/assets/5942c10c-9993-41d7-8075-eeb00abd6583" />
 
+
+### Step 5:- Click on Flip_tags and enter the create tag key definition
+
+<img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/5b708cdf-e336-4175-acab-0cc351a97d50" />
+
+
+### Step 6:- Enter tag key, description, enable cost-tracking and tag value type
+
+<img width="1349" height="517" alt="image" src="https://github.com/user-attachments/assets/7bfbcded-176d-43f2-9b2a-9f7ee22c7744" />
+
+<img width="1366" height="574" alt="image" src="https://github.com/user-attachments/assets/d2ae5471-7a0f-46b8-b6db-d28c8fa8fead" />
+
+
+### Step 7:- Create one more tag key
+
+<img width="1365" height="575" alt="image" src="https://github.com/user-attachments/assets/7250cb86-8981-4bf9-a7fd-15ad4d3f7867" />
+
+<img width="1354" height="581" alt="image" src="https://github.com/user-attachments/assets/3e6aa7b4-865d-4e09-adf4-ae5ab5749fcd" />
+
+***
+
+# How to apply tags
+
+### Step 1:- Go to the instances and enter into the instance then look for tags
+
+<img width="1365" height="578" alt="image" src="https://github.com/user-attachments/assets/9d24bac7-9c7a-475e-ab65-f36d9753db50" />
+
+Step 2:- Click on tags and then click on add
+
+<img width="1365" height="531" alt="image" src="https://github.com/user-attachments/assets/f8933af4-2902-4dff-99c7-3f1ec139a868" />
+
+Step 3:- Select the namespace which you have created, tag key and value
+
+
+
+Step 4:- Click on add tags
+
+
+
+Now you can see that this instance has been tagged under the prod team and with the owner's name darsh. So in future, if we need cost tracking of services that are created under owner Darsh, we can filter out easily.
+
+
+Step 5:- We can add these tags under any service, lets add it in block volume
