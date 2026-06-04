@@ -96,3 +96,27 @@ As we see that server now can be accessed.
 
 <img width="1343" height="571" alt="image" src="https://github.com/user-attachments/assets/74c3eea1-c6b2-43d7-af95-871ec7b12a78" />
 
+<img width="774" height="418" alt="image" src="https://github.com/user-attachments/assets/6e495615-d97b-404a-910b-ae5e9a0fc257" />
+
+Step 4:- Now try to run telnet
+
+<img width="1345" height="721" alt="image" src="https://github.com/user-attachments/assets/48e8f97f-421b-4945-91c3-1422e3c2718b" />
+
+Step 5:- First install the telnet
+
+<img width="1354" height="178" alt="image" src="https://github.com/user-attachments/assets/adf123ba-5df4-4182-91bf-8a0fcf39077a" />
+
+Step 6:- Since there is no egress rule with TCP protocol, this telnet command is unable to download files
+
+So Now go to again egress rule page and add one more rule having TCP Protocol
+
+<img width="1365" height="566" alt="image" src="https://github.com/user-attachments/assets/1f199de7-b8f3-44f3-8706-c02816fcb8fd" />
+
+<img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/ddd2dc1e-64e7-4bce-a69a-d8d7c4771793" />
+
+Step 7:- Now try the telnet command again
+
+<img width="1365" height="704" alt="image" src="https://github.com/user-attachments/assets/37d8d636-91c9-4644-923a-6c2d37e719eb" />
+
+
+
