@@ -116,3 +116,9 @@ Click Add Route Rules
 
 ***
 
+Create Security Lists
+
+Let's define basic guidelines for traffic. Click Security Lists > Create Security List:
+
+<img width="1368" height="542" alt="image" src="https://github.com/user-attachments/assets/e20121cf-de45-46c0-9ae4-ed095a0f96c2" />
+
