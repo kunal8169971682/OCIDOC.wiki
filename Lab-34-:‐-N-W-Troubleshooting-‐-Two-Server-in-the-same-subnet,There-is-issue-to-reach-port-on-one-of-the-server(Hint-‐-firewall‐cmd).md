@@ -108,3 +108,51 @@ From Target Server:
 
                           telnet 10.0.0.61 80
 
+
+Expected:
+
+Connected to <Server_IP>
+
+
+
+But still we get connection refused error.
+
+
+
+
+6. Verify Service is Listening on Port 80
+
+                                          netstat -tulnp | grep 80
+
+Expected Output
+
+tcp LISTEN 0 128 *:80 :
+
+
+No output is displayed. So no application/service is listening on Port 80.
+
+
+7. Verify Apache (httpd) Service Status
+
+Check whether Apache service is running:
+
+                                             systemctl status httpd
+
+
+Port 80 was allowed in OCI Security Lists and Linux firewalld. However, no application or service was listening on Port 80 on the target server. Therefore, connection attempts were rejected with "Connection Refused".
+
+Why "Connection Refused"?
+
+• Connection Timed Out → Network/Firewall issue
+
+• Connection Refused → Server reachable, but no service listening on that port
+
+
+
+8. Install Apache HTTP service
+
+Install the Apache package:
+
+                                               yum install httpd -y 
+
+
