@@ -169,11 +169,15 @@ No output is displayed. So no application/service is listening on Port 80.
 
 -------------------------------------------------------------------------------------------
 
+
 ## 8. Install Apache HTTP service
 
 ### Install the Apache package:
 
                                                yum install httpd -y 
+
+
+<img width="662" height="632" alt="14" src="https://github.com/user-attachments/assets/0896f87c-2952-4fde-9b16-4d611275caa7" />
 
 
 ### Apache HTTP Service was installed successfully.
@@ -194,6 +198,8 @@ No output is displayed. So no application/service is listening on Port 80.
 
 ### active (running)
 
+<img width="676" height="548" alt="15 1" src="https://github.com/user-attachments/assets/21c77679-0016-4c62-8853-204acba46460" />
+
 
 ### Apache service is running successfully.
 
@@ -204,6 +210,9 @@ No output is displayed. So no application/service is listening on Port 80.
 
                                               netstat -tulnp | grep 80
 
+<img width="676" height="176" alt="15 2" src="https://github.com/user-attachments/assets/f3c7babf-9b93-4bc4-92e3-ad1d29a4244f" />
+
+
 ### The server is now listening on Port 80.
 
 
@@ -213,6 +222,9 @@ No output is displayed. So no application/service is listening on Port 80.
 ## 10. Verify port connectivity on source Server
 
                                                   telnet 10.0.0.61 80
+
+
+<img width="681" height="241" alt="16" src="https://github.com/user-attachments/assets/69c4d4d3-bfd4-422f-bbc7-4d9d44b3e180" />
 
 
 ### The web service is responding successfully on Port 80.
