@@ -169,53 +169,53 @@ No output is displayed. So no application/service is listening on Port 80.
 
 -------------------------------------------------------------------------------------------
 
-8. Install Apache HTTP service
+## 8. Install Apache HTTP service
 
-Install the Apache package:
+### Install the Apache package:
 
                                                yum install httpd -y 
 
 
-Apache HTTP Service was installed successfully.
+### Apache HTTP Service was installed successfully.
 
-Start and Enable Apache Service
+### Start and Enable Apache Service
 
                                             systemctl start httpd
 
-Enable the service to start automatically after reboot:
+### Enable the service to start automatically after reboot:
 
                                                       systemctl enable httpd
 
-Verify service status:
+### Verify service status:
 
                                               systemctl status httpd
 
-Expected Output
+### Expected Output
 
-active (running)
+### active (running)
 
 
-Apache service is running successfully.
+### Apache service is running successfully.
 
 
 -------------------------------------------------------------------------------------
 
-9. Verify Port 80 is Listening
+## 9. Verify Port 80 is Listening
 
                                               netstat -tulnp | grep 80
 
-The server is now listening on Port 80.
+### The server is now listening on Port 80.
 
 
 
 -----------------------------------------------------------------------------------------------------------
 
-10. Verify port connectivity on source Server
+## 10. Verify port connectivity on source Server
 
                                                   telnet 10.0.0.61 80
 
 
-The web service is responding successfully on Port 80.
+### The web service is responding successfully on Port 80.
 
 
 
