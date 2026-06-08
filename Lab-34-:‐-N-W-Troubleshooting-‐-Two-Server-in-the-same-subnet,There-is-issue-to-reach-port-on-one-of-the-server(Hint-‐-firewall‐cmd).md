@@ -156,3 +156,61 @@ Install the Apache package:
                                                yum install httpd -y 
 
 
+Apache HTTP Service was installed successfully.
+
+Start and Enable Apache Service
+
+                                            systemctl start httpd
+
+Enable the service to start automatically after reboot:
+
+                                                      systemctl enable httpd
+
+Verify service status:
+
+                                              systemctl status httpd
+
+Expected Output
+
+active (running)
+
+
+Apache service is running successfully.
+
+
+9. Verify Port 80 is Listening
+
+                                              netstat -tulnp | grep 80
+
+The server is now listening on Port 80.
+
+
+
+10. Verify port connectivity on source Server
+
+                                                  telnet 10.0.0.61 80
+
+
+The web service is responding successfully on Port 80.
+
+
+
+***
+
+# Troubleshooting Summary
+
+The issue was related to port 80 connectivity between two servers in the same subnet. Initial troubleshooting confirmed that basic network connectivity was working successfully, as the target server responded to ping requests. Port connectivity testing using telnet failed, indicating that further investigation was required.
+
+OCI Security List configuration was verified, and the required ingress rule for TCP port 80 was already present. The Linux firewall (firewalld) was checked and found to be active. Port 80 was verified in the firewall configuration and was successfully allowed.
+
+Despite the firewall configuration being correct, telnet continued to return a "Connection Refused" error. This indicated that the target server was reachable, but no service was listening on port 80. Verification using netstat confirmed that no process was listening on the required port.
+
+Further investigation revealed that the Apache HTTP Server (httpd) package was not installed on the target server. The Apache HTTP Server was installed, started, and enabled. After installation, port 80 was verified to be in a listening state. A final telnet test from the source server confirmed successful connectivity to port 80.
+
+Root Cause
+
+No application/service was listening on port 80 because the Apache HTTP Server (httpd) was not installed on the target server.
+
+Resolution
+
+Installed and started the Apache HTTP Server (httpd), verified port 80 was listening, and successfully restored connectivity between the servers.
