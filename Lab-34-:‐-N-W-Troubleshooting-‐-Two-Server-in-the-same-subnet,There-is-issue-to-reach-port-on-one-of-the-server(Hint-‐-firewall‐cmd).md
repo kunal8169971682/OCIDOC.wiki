@@ -38,3 +38,73 @@ From Source Server:
                               
                             ping 10.0.0.36
 
+
+
+Our connection fails, so we have to continue troubleshooting.
+
+
+
+3. Verify OCI Network Configuration
+Security List Ingress Rule
+
+Here we have the ingress rule
+
+
+
+4. Check firewalld Status
+
+On Target Server:
+
+                                    systemctl status firewalld
+
+Output:
+
+running
+
+If firewalld is running, check firewall rules. Our firewall is active(running).
+
+
+
+
+Check Allowed Ports
+
+                                 firewall-cmd --list-ports
+
+
+Expected Output:
+
+80/tcp
+
+If our port is not listed, firewall is blocking it or port is not added in firewall
+
+
+Add Required Port
+
+Example for port 80:
+
+                                     firewall-cmd --permanent --zone=public --add-port=80/tcp
+
+Reload firewall:
+
+
+                               firewall-cmd –reload
+
+Verify:
+
+
+                              firewall-cmd --list-ports
+
+
+Expected:
+
+80/tcp
+
+
+5. Test Again
+From Target Server:
+
+
+                          telnet <Server_IP> <Port_Number>
+
+                          telnet 10.0.0.61 80
+
