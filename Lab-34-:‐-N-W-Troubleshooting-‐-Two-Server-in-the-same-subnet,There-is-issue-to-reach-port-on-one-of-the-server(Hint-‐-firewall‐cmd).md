@@ -15,18 +15,18 @@ Scenario
 --------------------------------------------
 # # Troubleshooting Steps
 
-1. Verify Basic Connectivity
+## 1. Verify Basic Connectivity
 
-From Source Server:
+### From Source Server:
 
                    ping <target_server_ip>
 
 
                       ping 10.0.0.36
 
-If ping works, network connectivity is fine. Our ping works fine.
+### If ping works, network connectivity is fine. Our ping works fine.
 
-<img width="664" height="410" alt="image" src="https://github.com/user-attachments/assets/250b2d79-f301-400b-98c6-144ddcfa425d" />
+<img width="671" height="359" alt="1" src="https://github.com/user-attachments/assets/f20fe03c-d2dd-4b6a-bd87-2ffabc094030" />
 
 
 2. Check Port Connectivity
