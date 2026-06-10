@@ -22,7 +22,7 @@ Scenario
                    ping <target_server_ip>
 
 
-                      ping 10.0.0.46
+                      ping 10.0.0.108
 
 ### If ping works, network connectivity is fine. Our ping works fine.
 
@@ -37,7 +37,7 @@ Scenario
                       telnet <target_server_ip> <Port_Number>
 
                               
-                            ping 10.0.0.36
+                            ping 10.0.0.108 80
 
 
 <img width="664" height="294" alt="2" src="https://github.com/user-attachments/assets/e32496d3-70b5-4dfc-9a2f-75229a55aec2" />
