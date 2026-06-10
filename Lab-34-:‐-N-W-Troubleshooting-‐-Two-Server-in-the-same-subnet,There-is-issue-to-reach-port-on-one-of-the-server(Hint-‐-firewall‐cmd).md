@@ -22,7 +22,7 @@ Scenario
                    ping <target_server_ip>
 
 
-                      ping 10.0.0.36
+                      ping 10.0.0.46
 
 ### If ping works, network connectivity is fine. Our ping works fine.
 
