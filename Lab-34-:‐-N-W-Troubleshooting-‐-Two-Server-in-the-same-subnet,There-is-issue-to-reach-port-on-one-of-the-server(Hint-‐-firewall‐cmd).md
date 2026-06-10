@@ -123,7 +123,7 @@ Scenario
 
                           telnet <Server_IP> <Port_Number>
 
-                          telnet 10.0.0.61 80
+                          telnet 10.0.0.108 80
 
 
 Expected:
