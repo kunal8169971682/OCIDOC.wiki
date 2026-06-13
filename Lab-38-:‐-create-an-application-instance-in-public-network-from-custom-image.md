@@ -207,7 +207,7 @@ An existing OCI instance already has the required software installed and configu
 
 ### And verify the security softwares
 
-<img width="927" height="476" alt="image" src="https://github.com/user-attachments/assets/06bcc0f3-7756-439b-b65d-3a5bea50f34b" />
+<img width="1365" height="222" alt="image" src="https://github.com/user-attachments/assets/5ce56d8d-198d-4f3f-9753-43f182e96540" />
 
 
 ### Validation
