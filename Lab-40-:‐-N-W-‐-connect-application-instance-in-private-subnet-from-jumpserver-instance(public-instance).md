@@ -100,6 +100,7 @@ Navigate to the directory and create a file with the .pem extension. Paste the p
 
                           cat privatekey.pem
 
+------------------------------------------------------------------
 
 <img width="820" height="296" alt="image" src="https://github.com/user-attachments/assets/7b58425c-53d8-4d1e-975e-050610ec365f" />
 
@@ -111,11 +112,10 @@ If you're stuck and can't type commands
 
 This will force quit without saving changes.
 
-Esc + :q!   # Quit, discard changes
-Esc + :wq   # Save and quit
-Esc + :w    # Save
-Esc + :q    # Quit
 
+<img width="798" height="270" alt="image" src="https://github.com/user-attachments/assets/fdb6fa89-8ffd-443d-85b7-4dc8e17abf1c" />
+
+-------------------------------------------------
 
 
 <img width="684" height="654" alt="image" src="https://github.com/user-attachments/assets/26f917a9-62d8-42b6-b11c-0020db9b51f0" />
@@ -129,6 +129,19 @@ Assign the appropriate permissions to the private key file to ensure secure SSH 
 
 <img width="690" height="247" alt="image" src="https://github.com/user-attachments/assets/7c40d547-ff6f-44d6-8bcc-c8c4b14f138d" />
 
+
+Step 6: Log in to the Application Instance from the Jump Server
+
+Use the SSH private key stored on the Jump Server to establish an SSH connection to the Application Instance using its private IP address.
+
+              ssh -i <path of ssh key file> opc@<Application_Instance_Private_IP>
+      
+             ssh -i /root/keys/privatekey.pem opc@10.0.0.153
+
+
+<img width="825" height="227" alt="image" src="https://github.com/user-attachments/assets/ba2d7d38-5a2e-4ad7-9ef4-87b4b08974ce" />
+
+And as you can see we have shifted from jump server (bastion_server) to app_server.
 
 
 
