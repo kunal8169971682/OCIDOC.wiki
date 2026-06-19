@@ -22,9 +22,12 @@ An Application Instance is deployed in a private subnet without a public IP addr
 ***
 Lab Practice
 
-Step 1: Log in to the Jump Server
+Step 1: Create 2 server (instances), one with public subnet which is bastion_test_server and another one we create in private subnet which is app_server
 
-Connect to the Jump Server (bastion_server) using its Public IP address and SSH key.
+<img width="1128" height="314" alt="image" src="https://github.com/user-attachments/assets/15196419-ebd0-4b2a-b0e5-7df0589dba7a" />
+
+Step 2 : 
+
 
 
 
