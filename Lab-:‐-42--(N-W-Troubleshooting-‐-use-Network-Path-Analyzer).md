@@ -63,5 +63,9 @@ Step 2 - Click on Create Path Analysis
 
 <img width="1128" height="482" alt="image" src="https://github.com/user-attachments/assets/9778fe38-e46e-438f-a0dd-986e8d85bfcf" />
 
+<img width="1358" height="570" alt="image" src="https://github.com/user-attachments/assets/174c0b93-35ab-497e-91e3-a6fbbd820bfb" />
+
+<img width="1365" height="575" alt="image" src="https://github.com/user-attachments/assets/85249e45-f383-4753-8151-5111c6d8f214" />
+
 
 
