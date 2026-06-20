@@ -47,25 +47,41 @@ Step 1- Navigate to Network Path Analyzer via Networking → Network Command Cen
 <img width="1369" height="588" alt="image" src="https://github.com/user-attachments/assets/aca0bbd0-5639-463f-915a-9541dcddc63a" />
 
 
-Step 2 - Click on Create Path Analysis
+Step 2 - Click on Create Path Analysis and fill Configure analysis details 
 
 <img width="1365" height="555" alt="image" src="https://github.com/user-attachments/assets/24eaf0be-df90-49bc-8a63-6c6df85fee62" />
 
-<img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/02809ffb-39e9-490f-bfec-365b308f6370" />
+<img width="1365" height="523" alt="image" src="https://github.com/user-attachments/assets/5b7d434d-2694-4eb4-ad32-c519c8fe16b1" />
 
-<img width="1365" height="602" alt="image" src="https://github.com/user-attachments/assets/872c051a-0313-4f57-a05b-5febefe220f5" />
+Step 3 - Now keep source (Enter IP address) --> Destination (Enter IP address) All the details have already mention in screenshot and once you complete the source and destination ---> Direction (BI-Directional)  ---> Run anlysis.
 
-<img width="1365" height="483" alt="image" src="https://github.com/user-attachments/assets/03e2dea3-e655-41d4-85f3-cf493c419bc4" />
+SOURCE :- 
 
-<img width="1365" height="572" alt="image" src="https://github.com/user-attachments/assets/78824b6c-54b3-4a3a-9820-e0f6641d9e43" />
+<img width="1094" height="146" alt="image" src="https://github.com/user-attachments/assets/9ea8f04d-62e7-4f6a-a858-f6c3b150b7c5" />
 
-<img width="1365" height="613" alt="image" src="https://github.com/user-attachments/assets/5637e855-c75c-4bd7-a92e-faa64048c190" />
+<img width="1365" height="565" alt="image" src="https://github.com/user-attachments/assets/b27d1ff5-449f-42b3-a396-19a180db3bff" />
 
-<img width="1128" height="482" alt="image" src="https://github.com/user-attachments/assets/9778fe38-e46e-438f-a0dd-986e8d85bfcf" />
 
-<img width="1358" height="570" alt="image" src="https://github.com/user-attachments/assets/174c0b93-35ab-497e-91e3-a6fbbd820bfb" />
+DESTINATION :- 
 
-<img width="1365" height="575" alt="image" src="https://github.com/user-attachments/assets/85249e45-f383-4753-8151-5111c6d8f214" />
+<img width="1102" height="402" alt="image" src="https://github.com/user-attachments/assets/f83230cd-04e6-4c1e-89e0-2417a38de8ce" />
+
+<img width="1363" height="512" alt="image" src="https://github.com/user-attachments/assets/89facfdf-bc42-4f29-9314-af2c08451a4a" />
+
+Direction :- 
+<img width="1322" height="243" alt="image" src="https://github.com/user-attachments/assets/29bcbeb6-1464-4a68-9826-7461f9522b1b" />
+
+Once you fill details for Source & Destination then click on Run anlysis.
+
+<img width="1365" height="587" alt="image" src="https://github.com/user-attachments/assets/1f6e6ae8-e8f6-4cfe-8c59-3f355b51f4e5" />
+
+<img width="1365" height="580" alt="image" src="https://github.com/user-attachments/assets/492ec535-20c7-4dc4-a931-913e26c85f6a" />
+
+<img width="1365" height="551" alt="image" src="https://github.com/user-attachments/assets/b4e9202e-f8a1-4cac-ae90-650cb594a377" />
+
+
+
+
 
 
 
