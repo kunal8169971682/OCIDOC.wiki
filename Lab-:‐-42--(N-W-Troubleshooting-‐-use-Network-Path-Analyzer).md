@@ -47,5 +47,21 @@ Step 1- Navigate to Network Path Analyzer via Networking → Network Command Cen
 <img width="1369" height="588" alt="image" src="https://github.com/user-attachments/assets/aca0bbd0-5639-463f-915a-9541dcddc63a" />
 
 
-Step 2- Click Set up Network Path Analyzer policies and select Root Compartment before Setup the policy for Path Analyzer
+Step 2 - Click on Create Path Analysis
+
+<img width="1365" height="555" alt="image" src="https://github.com/user-attachments/assets/24eaf0be-df90-49bc-8a63-6c6df85fee62" />
+
+<img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/02809ffb-39e9-490f-bfec-365b308f6370" />
+
+<img width="1365" height="602" alt="image" src="https://github.com/user-attachments/assets/872c051a-0313-4f57-a05b-5febefe220f5" />
+
+<img width="1365" height="483" alt="image" src="https://github.com/user-attachments/assets/03e2dea3-e655-41d4-85f3-cf493c419bc4" />
+
+<img width="1365" height="572" alt="image" src="https://github.com/user-attachments/assets/78824b6c-54b3-4a3a-9820-e0f6641d9e43" />
+
+<img width="1365" height="613" alt="image" src="https://github.com/user-attachments/assets/5637e855-c75c-4bd7-a92e-faa64048c190" />
+
+<img width="1128" height="482" alt="image" src="https://github.com/user-attachments/assets/9778fe38-e46e-438f-a0dd-986e8d85bfcf" />
+
+
 
