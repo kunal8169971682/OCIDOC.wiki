@@ -199,3 +199,163 @@ Example:
 <img width="1136" height="294" alt="image" src="https://github.com/user-attachments/assets/06c4c70d-8b9e-4b1f-8cd7-e1cb9d413f9c" />
 
 
+### Step 14: Destroy the Terraform Resources
+
+If you want to delete the resources created by Terraform, run the following command:
+
+                          terraform destroy
+
+**Review the resources listed for deletion. When prompted for confirmation, type yes and press Enter.**
+
+<img width="1365" height="500" alt="image" src="https://github.com/user-attachments/assets/53af180f-d48b-4ff0-a517-2e2942615779" />
+
+
+### Step 15: Verify Resource Deletion
+
+**After the terraform destroy command completes successfully, verify in the OCI Console that the compute instance and any related resources created by Terraform have been deleted.**
+
+<img width="1147" height="293" alt="image" src="https://github.com/user-attachments/assets/e9b7ebcb-8529-44a5-bade-810d7ccfa965" />
+
+
+-------------------------------------------------------------
+
+Additional Notes
+• Make sure the Terraform file, private key file, and provider configuration are all correct before running terraform init, plan, or apply.
+
+• The region in the provider block should match the OCI region where you want to create the resources.
+
+• If we are running Terraform from our local machine, the recommended authentication method is APIKey.
+
+• Keep the private key file secure and do not share it with others.
+
+Common auth methods in the OCI Terraform provider
+1. APIKey
+
+When to use:
+
+Use this method when running Terraform from our local machine, laptop, VS Code, or any external system outside OCI.
+
+How it works:
+
+You generate an OCI API signing key for your user, upload the public key to OCI, and then provide details such as tenancy OCID, user OCID, fingerprint, private key path, and region in the provider block.
+
+2. InstancePrincipal
+
+When to use:
+
+Use this when Terraform is running from an OCI Compute instance and you want that instance to access OCI resources without storing API keys.
+
+How it works:
+
+You create a dynamic group for the instance and add the required IAM policies. Then Terraform authenticates using the instance identity itself.
+
+3. SecurityToken
+
+When to use:
+
+Use this when you want temporary, session-based authentication instead of a permanent API key.
+
+How it works:
+
+A temporary security token is generated (usually through OCI CLI/session authentication), and Terraform uses that token to access OCI resources.
+
+4. ResourcePrincipal
+
+When to use:
+
+Use this when Terraform or automation is running inside an OCI service that needs to access other OCI resources.
+
+How it works:
+
+The OCI service/resource uses its own identity to authenticate, and access is controlled through IAM policies.
+
+5. OKEWorkloadIdentity
+
+When to use:
+
+Use this when your workload is running inside an OKE (Oracle Kubernetes Engine) cluster and needs access to OCI resources.
+
+How it works:
+
+The Kubernetes workload uses OKE workload identity instead of API keys, and OCI permissions are granted through the required policies.
+
+
+
+***
+
+# Method 2: Create Instance through Terraform and Stack using GUI in OCI
+
+### Step 1: Save the Instance Configuration as a Stack
+
+**In the OCI Console, start creating a Compute Instance and complete all the required details. On the Review page, click Save as Stack instead of Create. This saves the instance configuration as a Resource Manager Stack that can be managed through Terraform in OCI.**
+
+<img width="1365" height="543" alt="image" src="https://github.com/user-attachments/assets/9cfa1118-2808-42f9-aa61-f42bf808156c" />
+
+
+### Step 2: Verify the Created Stack in Resource Manager
+
+**After clicking Save as Stack, the stack is created successfully in Resource Manager. Open Developer Services → Resource Manager → Stacks and verify that the newly created stack is listed with the status Active.**
+
+<img width="1365" height="505" alt="image" src="https://github.com/user-attachments/assets/1ba4ffb9-d949-4cc7-aa87-8c68cb8bbb75" />
+
+
+### Step 3: Open the Stack and Run a Plan Job
+
+**Open the created stack in Resource Manager and run a Plan job. The Plan job reviews the Terraform configuration and shows the resources that will be created by the stack without actually provisioning them.**
+
+<img width="1365" height="550" alt="image" src="https://github.com/user-attachments/assets/ef01a893-ab1a-42fe-a569-6d1399ee0c09" />
+<img width="1374" height="593" alt="image" src="https://github.com/user-attachments/assets/e56ad257-deb1-4358-b6cb-16a868f42bc0" />
+
+
+### Step 4: Review the Plan Job Output
+
+**After the Plan job completes successfully, open the Jobs section of the stack and review the plan output. Verify the resources that Terraform is going to create and confirm that the configuration is correct before proceeding with the apply operation.**
+
+<img width="1365" height="534" alt="image" src="https://github.com/user-attachments/assets/fac602c5-a454-4275-b51d-23e6dc43c1ae" />
+<img width="1128" height="396" alt="image" src="https://github.com/user-attachments/assets/d2322928-1ecc-4ca3-9164-57743e6d30fd" />
+
+### Step 5: Run the Apply Job
+
+**After reviewing the Plan job output, click Apply in the stack to create the resources defined in the Terraform configuration.**
+
+<img width="1365" height="518" alt="image" src="https://github.com/user-attachments/assets/10ac4ac7-c7d8-4f10-94e8-90f9b9420765" />
+<img width="1365" height="600" alt="image" src="https://github.com/user-attachments/assets/e6a90eab-e7cc-4670-b09c-9e9147460812" />
+
+**Apply job plan resolution:**
+
+**This option defines how the apply job uses the existing Terraform plan before creating resources. When it is set to Automatically approved, the apply job proceeds directly without waiting for manual approval.**
+
+### Step 6: Review the Apply Job Output
+
+**After the Apply job completes successfully, open the Jobs section of the stack and verify that the apply job status is Succeeded.**
+
+<img width="1365" height="569" alt="image" src="https://github.com/user-attachments/assets/d4804417-5ba7-4feb-9dd4-7b052466d46b" />
+
+### Step 7: Verify the Created Compute Instance
+
+**After the apply job is completed successfully, go to the OCI Console and verify that the compute instance has been created successfully.**
+
+<img width="1365" height="355" alt="image" src="https://github.com/user-attachments/assets/d5137f1a-030f-4535-91ba-38c7096708e9" />
+
+
+### Step 8: Run the Destroy Job
+
+**If you want to remove the resources created by the stack, open the stack in Resource Manager and run a Destroy job.**
+
+**A Plan job is not mandatory before Destroy. You can directly run the Destroy job from the stack. Running a plan before destroy is optional and is useful only if you want to review which resources will be deleted before starting the destroy operation.**
+
+<img width="1365" height="517" alt="image" src="https://github.com/user-attachments/assets/df38c197-abdc-48a7-9880-7f2e2f4a16a2" />
+
+<img width="1365" height="569" alt="image" src="https://github.com/user-attachments/assets/f8c55f94-9b87-49ac-a54d-698fdebca5b2" />
+
+
+### Step 9: Review the Destroy Job Output
+
+**After the Destroy job completes successfully, open the Jobs section of the stack and verify that the destroy job status is Succeeded.**
+
+<img width="1365" height="562" alt="image" src="https://github.com/user-attachments/assets/55d087c2-37c7-4a04-b0cc-7f99a8925342" />
+
+
+**After the destroy job completes successfully, go to the OCI Console and verify that the compute instance and any related resources created by the stack have been deleted successfully.**
+
+<img width="1365" height="357" alt="image" src="https://github.com/user-attachments/assets/1402c5fa-95c5-4c5c-b6bf-590a1172f49e" />
