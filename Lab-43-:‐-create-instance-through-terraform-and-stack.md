@@ -96,6 +96,8 @@ In the OCI Console, start creating a Compute Instance and complete all the requi
 <img width="1365" height="579" alt="image" src="https://github.com/user-attachments/assets/5cdbaee5-9c70-4ea4-8ee1-f1decada0a37" />
 <img width="1365" height="580" alt="image" src="https://github.com/user-attachments/assets/01b15104-cead-4264-ac23-cd6fcda268b7" />
 
+<img width="1365" height="582" alt="image" src="https://github.com/user-attachments/assets/518620fc-b940-40f2-b175-8827471cd38f" />
+
 
 ### Step 6: Generate and Configure the OCI API Signing Key
 
