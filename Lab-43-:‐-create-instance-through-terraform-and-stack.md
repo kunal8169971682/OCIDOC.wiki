@@ -101,4 +101,49 @@ In the OCI Console, start creating a Compute Instance and complete all the requi
 
 ### Step 6: Generate and Configure the OCI API Signing Key
 
+**Open the OCI Console, click the Profile icon, and go to User settings. Under Resources, open Tokens and Keys and click Add API Key.**
+
+<img width="1365" height="284" alt="image" src="https://github.com/user-attachments/assets/ff38187c-4037-41bf-8d40-d29a478739ff" />
+<img width="1365" height="506" alt="image" src="https://github.com/user-attachments/assets/ec6d0bcd-52aa-4cc2-8a96-b814b7f91ed8" />
+
+
+**Choose Generate API Key Pair if you want OCI to create the key pair automatically, or choose Paste public keys if you already have a public key. Download the generated private key and public key, or save the private key securely if it is already available.**
+
+<img width="1365" height="571" alt="image" src="https://github.com/user-attachments/assets/893eedd7-5214-4ed6-a294-53853a491bbb" />
+<img width="1365" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5594ee-b3d3-4a99-b10c-d536b18bcb1f" />
+
+**After the key is generated, click Add to upload the public key to OCI. The configuration preview displays details such as user OCID, tenancy OCID, fingerprint, and region, which can be used in the Terraform provider block.**
+
+<img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/21e3b638-088c-403e-894e-3a7ee8bbc4a4" />
+
+
+### Step 7: Create the Private Key File
+
+**Create a file for the private key, paste or upload the private key content into that file, and save it in the required location. This file will be referenced in the OCI Terraform provider configuration.**
+
+**Example path: ~/.oci/oci_api_key.pem**
+
+<img width="1365" height="572" alt="image" src="https://github.com/user-attachments/assets/dc333353-97af-4397-a91f-1d3dbe27ec3d" />
+
+<img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/35d4bd3b-2f15-4e35-b1d9-a562bba39a19" />
+
+
+### Step 8: Configure the OCI Provider Block
+
+**In the Terraform script, update the provider "oci" block with the required OCI authentication details such as:**
+
+**• auth**
+
+**• tenancy_ocid**
+
+**• user_ocid**
+
+**• fingerprint**
+
+**• private_key_path**
+
+**• region**
+
+
+
 
