@@ -145,5 +145,57 @@ In the OCI Console, start creating a Compute Instance and complete all the requi
 **• region**
 
 
+<img width="1071" height="332" alt="image" src="https://github.com/user-attachments/assets/9fb5eb19-4911-4973-b599-a38c666e79da" />
+<img width="1365" height="603" alt="image" src="https://github.com/user-attachments/assets/a5a25875-c56e-44a8-9909-41c7499ab102" />
+
+### Step 9: Open the Terminal
+
+Open the terminal and navigate to the folder where the Terraform files are saved.
+
+Example:
+
+                                  cd <terraform-folder-path>
+
+
+### Step 10: Initialize Terraform
+
+**Run the following command to initialize Terraform in the working directory:**
+
+                    terraform init
+
+<img width="1362" height="577" alt="image" src="https://github.com/user-attachments/assets/784e0586-4d2c-4ab4-8585-6d12d2502469" />
+
+****This command downloads the required Terraform provider plugins and prepares the working directory.****
+
+
+### Step 11: Review the Execution Plan
+
+**Run the following command to review the execution plan and verify the resources Terraform will create:**
+
+                       terraform plan
+
+<img width="1365" height="552" alt="image" src="https://github.com/user-attachments/assets/402cf0d3-3538-4af9-9789-9cb328610628" />
+<img width="1365" height="581" alt="image" src="https://github.com/user-attachments/assets/6a84ae5b-64ba-4eab-96bd-a1228db0768e" />
+
+**This step helps confirm that the configuration is correct before creating the resources.**
+
+
+### Step 12: Apply the Terraform Configuration
+
+**Run the following command to create the resources in OCI:**
+
+         terraform apply
+
+**When prompted for confirmation, type yes and press Enter.**
+
+<img width="1364" height="561" alt="image" src="https://github.com/user-attachments/assets/79742c8a-2ea1-48e2-a925-82062f65855c" />
+<img width="1365" height="562" alt="image" src="https://github.com/user-attachments/assets/c7c5568e-8d58-4411-9baf-ada53db0c8df" />
+
+
+### Step 13: Verify the Compute Instance
+
+**After the terraform apply command completes successfully, go to the OCI Console and verify that the compute instance has been created successfully.**
+
+<img width="1136" height="294" alt="image" src="https://github.com/user-attachments/assets/06c4c70d-8b9e-4b1f-8cd7-e1cb9d413f9c" />
 
 
