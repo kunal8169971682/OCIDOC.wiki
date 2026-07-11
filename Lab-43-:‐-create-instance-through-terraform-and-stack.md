@@ -67,6 +67,8 @@ In the OCI Console, start creating a Compute Instance and complete all the requi
 
 <img width="1365" height="585" alt="image" src="https://github.com/user-attachments/assets/186471e3-b650-4c66-a86a-8fb33f121986" />
 
+**Note :- Plz do not click  "Run Apply"  check button.**
+
 
 ### Step 3: Download the Terraform Configuration
 
